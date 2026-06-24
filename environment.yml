@@ -1,0 +1,11 @@
+name: base
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - ruff
+  - pandas
+  - sqlalchemy
+  - scikit-learn
+  - pyodbc
+  - jupyterlab
